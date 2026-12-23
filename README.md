@@ -4,7 +4,7 @@
 
 ### Overview
 
-GCE4SWOS (Ghizza's Career Editor for Sensible World of Soccer) is a Python application for editing `.car` files (career save files) from Sensible World of Soccer.  
+GCE4SWOS (Ghizza's Career Editor for Sensible World of Soccer) is a Python application for editing `.car` files (career save files) from Sensible World of Soccer 96/97.  
 It allows you to modify the following:
 
 **Managed team**
@@ -41,7 +41,7 @@ After installation, verify by opening a terminal or command prompt and running `
 
 ### Panoramica
 
-GCE4SWOS (Ghizza's Career Editor for Sensible World of Soccer) è un'applicazione Python per modificare i file `.car` (i salvataggi delle carriere) di Sensible World of Soccer.  
+GCE4SWOS (Ghizza's Career Editor for Sensible World of Soccer) è un'applicazione Python per modificare i file `.car` (i salvataggi delle carriere) di Sensible World of Soccer 96/97.  
 Consente di intervenire sui seguenti elementi:
 
 **Squadra allenata**

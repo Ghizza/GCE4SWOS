@@ -5,8 +5,7 @@
 > [!WARNING]
 > **This project has been discontinued.**
 >
-> Please use the new and improved version:
-> **[SWOS Forge](https://github.com/Ghizza/swos-forge)** which supports:
+> Please use the new and improved **[SWOS Forge](https://github.com/Ghizza/swos-forge)** app, which supports:
 >
 > - SWOS 96/97
 > - SWOS 2020

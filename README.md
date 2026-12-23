@@ -50,6 +50,17 @@ After installation, verify by opening a terminal or command prompt and running `
 
 ---
 
+> [!WARNING]
+> **Questo progetto è stato interrotto.**
+>
+> Usa la nuova app **[SWOS Forge](https://github.com/Ghizza/swos-forge)**, che supporta:
+>
+> - SWOS 96/97
+> - SWOS 2020
+> - SWOS United
+>
+> Questa repository non è più mantenuta.
+
 ### Panoramica
 
 GCE4SWOS (Ghizza's Career Editor for Sensible World of Soccer) è un'applicazione Python per modificare i file `.car` (i salvataggi delle carriere) di Sensible World of Soccer 96/97.  

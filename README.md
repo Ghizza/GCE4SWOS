@@ -2,6 +2,14 @@
 
 **🇬🇧 [English](#overview)** | 🇮🇹 **[Italiano](#panoramica)**
 
+> [!WARNING]
+> **This project has been discontinued.**
+>
+> Please use the new and improved version:
+> **[SWOS Forge](https://github.com/Ghizza/swos-forge)**
+>
+> This repository is no longer maintained.
+
 ### Overview
 
 GCE4SWOS (Ghizza's Career Editor for Sensible World of Soccer) is a Python application for editing `.car` files (career save files) from Sensible World of Soccer 96/97.  
